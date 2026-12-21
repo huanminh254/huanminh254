@@ -7,7 +7,7 @@
 <h1 align="center">Hi 👋, I'm Nguyen Minh Huan</h1>
 
 <h3 align="center">
-  Android Developer Fresher | Kotlin | Jetpack Compose | MVVM
+  Android Developer Fresher
 </h3>
 
 ## About Me
